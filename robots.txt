@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jenniferashley22.github.io/https-floridacountymap-com-guide-c7d1/sitemap.xml
